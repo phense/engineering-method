@@ -80,3 +80,10 @@ This inventory records implemented, changed, and historically removed capabiliti
 - Status: available
 - Summary: Engineering 0.3.0 and Writing 0.1.0 bundle the same 69 immutable Core exports and eight shared support skills. Full suites pass (335 engineering, 163 writing, 159 core), isolated package state/recovery and disposable native installation/coexistence pass. No fresh live model routing, PDF render or global profile rollout claimed.
 - Related backlog: `EM-018`
+
+<!-- engineering-method:feature {"schema_version":1,"id":"F-012","name":"Agent-system consolidation","summary":"Shared single agent loop policy (five justifications for a separate context) applied by delegation and proportionality; consolidating-agents skill with read-only agent-inventory scanner, C0/C1 evaluation baseline and one-change-at-a-time folding into skills, tools and domain knowledge. Rehearsed on a synthetic 20-agent, three-domain system; unscripted routing case added, not yet run.","status":"available","related_backlog_ids":["EM-023"],"updated_at":"2026-11-30T10:28:31Z"} -->
+## `F-012` Agent-system consolidation
+
+- Status: available
+- Summary: Shared single agent loop policy (five justifications for a separate context) applied by delegation and proportionality; consolidating-agents skill with read-only agent-inventory scanner, C0/C1 evaluation baseline and one-change-at-a-time folding into skills, tools and domain knowledge. Rehearsed on a synthetic 20-agent, three-domain system; unscripted routing case added, not yet run.
+- Related backlog: `EM-023`

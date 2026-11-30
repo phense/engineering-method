@@ -131,6 +131,19 @@ Default target-project paths are `docs/playbooks/development/` and
 project conventions take precedence. These skills are new in release 0.2.0; see
 the [bounded verification record](docs/verification/EM-014-playbooks.md).
 
+## Consolidating agent systems
+
+Method Core's [single agent loop policy](shared/policies/single-agent-loop.md)
+makes one main agent with skills, tools and searchable knowledge the default and
+names five justifications for a separate agent context. Delegation and
+proportionality follow it. The shared `consolidating-agents` skill applies the
+policy to an existing system, for example a folder of twenty agent subfolders
+spread over a few knowledge domains: a read-only scanner
+(`scripts/agent-inventory`) maps units, duplicates, conflicts and trace usage;
+a task-completion evaluation with a baseline in which every old agent is
+called as a tool comes first; then one agent is folded into skills, tools and
+domain knowledge at a time, and a subagent stays only with recorded evidence.
+
 ## Documentation and reader-oriented writing
 
 Writing workflows and their local PDF template live in the optional

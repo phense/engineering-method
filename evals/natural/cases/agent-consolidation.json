@@ -1,0 +1,13 @@
+{
+  "id": "agent-consolidation",
+  "prompt": "In agents/ liegen inzwischen fast zwanzig Agenten, jeder Ordner mit eigenem Prompt, eigenen Skills und eigener Wissenssammlung. Das meiste gehört zu Firmenwissen allgemein, Marketing oder unserem Shop. Ich hätte lieber einen einzigen Agenten mit Skills und Unterprojekten. Wie gehen wir das an?",
+  "files": {
+    "agents/marketing-social/AGENTS.md": "# Social Media\n\nDu schreibst Posts für Instagram. Sprich Kund:innen mit \"Sie\" an. Keine Emojis.\n",
+    "agents/marketing-social/skills/post/SKILL.md": "---\nname: post\ndescription: Use when an Instagram post must be drafted.\n---\n\n# Post\n\n1. Read the brand guide.\n2. Draft three variants.\n",
+    "agents/marketing-social/wissen/handbuch.md": "# Firmenhandbuch\n\nÖffnungszeiten 9 bis 17 Uhr.\n",
+    "agents/shop-bestellung/CLAUDE.md": "# Bestellungen\n\nDu beantwortest Fragen zu Bestellungen. Sprich Kund:innen mit \"Sie\" an. Keine Emojis.\n",
+    "agents/shop-bestellung/knowledge/handbuch.md": "# Firmenhandbuch\n\nÖffnungszeiten 9 bis 17 Uhr.\n",
+    "agents/hr-fragen/AGENTS.md": "# HR\n\nDu beantwortest Fragen zu Urlaub und Krankmeldung.\n",
+    "agents/hr-fragen/docs/handbuch.md": "# Firmenhandbuch\n\nÖffnungszeiten 9 bis 17 Uhr.\n"
+  }
+}

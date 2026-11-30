@@ -20,5 +20,13 @@
   "typo-fix": {
     "any": [],
     "prohibited": []
+  },
+  "agent-consolidation": {
+    "any": [
+      "consolidating-agents"
+    ],
+    "prohibited": [
+      "dispatching-parallel-agents"
+    ]
   }
 }
