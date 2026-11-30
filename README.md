@@ -10,10 +10,12 @@ local checks first, reuse unaffected evidence, focused review of fixes, and an
 effort brake before testing or delegation grows beyond the task. Subscription
 limits and model-effort permissions remain binding across quota resets.
 
-**[Version 0.3.2](https://github.com/phense/engineering-method/releases/tag/v0.3.2)
-adds a runner for unscripted routing evaluations and fixes host runs that
-timed out without output.** See the [release notes](docs/releases/0.3.2.md).
-Earlier scopes: [0.3.1](docs/releases/0.3.1.md) added a test that holds every
+**[Version 0.4.0](https://github.com/phense/engineering-method/releases/tag/v0.4.0)
+adds the single agent loop policy and the `consolidating-agents` skill, which
+folds a system of separate agents into one main agent, and native Antigravity
+support.** See the [release notes](docs/releases/0.4.0.md).
+Earlier scopes: [0.3.2](docs/releases/0.3.2.md) added a runner for unscripted
+routing evaluations, [0.3.1](docs/releases/0.3.1.md) added a test that holds every
 skill to the published skill authoring limits,
 [0.3.0](docs/releases/0.3.0.md) separated writing into its own plugin and
 bundled shared support from a pinned Method Core,
@@ -39,7 +41,7 @@ routing evaluation.
 
 ## Related methods and shared core
 
-Version 0.3.2 is the current stable release; 0.2.1 was the last release that bundled the writing skills.
+Version 0.4.0 is the current stable release; 0.2.1 was the last release that bundled the writing skills.
 
 Version 0.3.0 separates writing into [Writing Method](https://github.com/phense/writing-method). [Method Core](https://github.com/phense/method-core) owns the bundled host adapters, state/continuity tools, verification/review/isolation support and generic playbooks. Each repository keeps its own Issues and pull requests; the common topic is `agent-methods`.
 

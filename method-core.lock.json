@@ -417,7 +417,7 @@
     }
   ],
   "repository": "https://github.com/phense/method-core.git",
-  "revision": "d912bd5514a3e4fc969436ce084f1698bb60cf4e",
+  "revision": "307b42788f2596afff2c83a2e700b45638eb830c",
   "schema_version": 1,
   "version": "0.2.0"
 }

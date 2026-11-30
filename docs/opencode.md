@@ -1,7 +1,7 @@
 # OpenCode integration
 
-Version 0.3.2 bundles 19 engineering/shared skills. Writing Method
-bundles its own 18 writing/shared skills and a distinct `writing-method.js`
+Version 0.4.0 bundles 20 engineering/shared skills. Writing Method
+bundles its own 31 writing, story and shared skills and a distinct `writing-method.js`
 loader. Both use the same adapter from Method Core. Earlier release evidence
 under `docs/verification/` describes the combined historical packages and is not
 fresh discovery evidence for this split.
@@ -16,7 +16,7 @@ macOS. Use version 0.1.1 or newer; the earlier v0.1.0 release predates this
 integration. Clone a retained checkout and install from it:
 
 ```sh
-git clone --branch v0.3.2 --depth 1 https://github.com/phense/engineering-method.git
+git clone --branch v0.4.0 --depth 1 https://github.com/phense/engineering-method.git
 cd engineering-method
 ```
 
