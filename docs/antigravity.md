@@ -3,7 +3,7 @@
 Engineering Method ships a native Antigravity plugin manifest at
 `.antigravity-plugin/plugin.json` and bundles the shared
 [Antigravity adapter](../shared/platform/antigravity.md) from Method Core.
-It exposes the same 19 engineering and shared support skills used by Claude,
+It exposes the same 20 engineering and shared support skills used by Claude,
 Codex, and OpenCode, and coexists cleanly with
 [Writing Method](https://github.com/phense/writing-method).
 

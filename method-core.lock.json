@@ -62,6 +62,16 @@
     },
     {
       "mode": "100755",
+      "path": "scripts/agent-inventory",
+      "sha256": "3ccbb5aa9152d3dd8edbb840e6384c0ee7c745269d068e3efaa037bd1b41cec4"
+    },
+    {
+      "mode": "100644",
+      "path": "scripts/agent_inventory.py",
+      "sha256": "0aaf81567f47d876a932def6ba4e192cd583ffe75449b89f7be564c6b663cf28"
+    },
+    {
+      "mode": "100755",
       "path": "scripts/backlog-to-issues",
       "sha256": "cf6c09a9ee0ab7263f3b0ff95786cba427316da48cc22ab25b95e910bd4b73cb"
     },
@@ -178,7 +188,7 @@
     {
       "mode": "100644",
       "path": "shared/policies/model-routing.md",
-      "sha256": "6e6bbeb368ab4ba834164d0150b62cd4704cfead6defa56a29a8482010d60e6d"
+      "sha256": "10124ed14f45d73d6b54313fb1a4c5793f4dd3a96a16a6996322dcd3d1bb76f6"
     },
     {
       "mode": "100644",
@@ -188,12 +198,32 @@
     {
       "mode": "100644",
       "path": "shared/policies/proportionality.md",
-      "sha256": "4bb817f1853e058241e1ed860a925342ce73f8ffd10d9e82fc79395ebccc54c7"
+      "sha256": "f2e712008b4c1b6eff2d75fa7b985eec2c300daae111710c198688226f951dbf"
+    },
+    {
+      "mode": "100644",
+      "path": "shared/policies/single-agent-loop.md",
+      "sha256": "1c0d64714c28e6b9d3dda2c5690943f5828e0f3d5ee126a498399cd79b291fc0"
+    },
+    {
+      "mode": "100644",
+      "path": "skills/consolidating-agents/SKILL.md",
+      "sha256": "59546cde14643222a4b5c44542f386c1d585abe760bfa67076ab7a1cef4283b4"
+    },
+    {
+      "mode": "100644",
+      "path": "skills/consolidating-agents/references/evaluation.md",
+      "sha256": "78eda9c6a4994939eb56819ef2d7dbc40b33c5b8c69bc8920ba1deb4b4104308"
+    },
+    {
+      "mode": "100644",
+      "path": "skills/consolidating-agents/references/target-layout.md",
+      "sha256": "20b045cdaaddc87fb8c775cb84ffd7869bb57b4cf77d175ce4c6210acb291cf5"
     },
     {
       "mode": "100644",
       "path": "skills/dispatching-parallel-agents/SKILL.md",
-      "sha256": "340659cce89cc6d8dad13f754f1ebe2523460d75fde4e7c998020ea2ebba37d4"
+      "sha256": "bb06d6141806ba9ff413cdbdb018d0e13069ade210162f51b805a17a78087b90"
     },
     {
       "mode": "100644",
@@ -234,6 +264,11 @@
       "mode": "100644",
       "path": "skills/verification-before-completion/SKILL.md",
       "sha256": "faaf2467dbfc9d10d280d1891762ba8e3da6e2220c77f870fdc1ef0347901fa7"
+    },
+    {
+      "mode": "100644",
+      "path": "templates/consolidation/plan.md",
+      "sha256": "a8eacbe2cebdefe605e5a72d97ca0732e3b9daa142938a2bfa6e69ba8d64b76d"
     },
     {
       "mode": "100644",
@@ -279,6 +314,11 @@
       "mode": "100644",
       "path": "tests/fixtures/legacy-project/FEATURES.md",
       "sha256": "3320ed5408998410fa0959c548f46db4879d6b71da52fdbc4ff1fbe9d0328dea"
+    },
+    {
+      "mode": "100644",
+      "path": "tests/test_agent_inventory.py",
+      "sha256": "3ed0ce194d652c0bb0ec84cf69627be2dd6925e00d679a2777e47d6508428941"
     },
     {
       "mode": "100644",
@@ -373,11 +413,11 @@
     {
       "mode": "100644",
       "path": "third-party/core-sources.lock.json",
-      "sha256": "91a39dfde56856e141cc29795bea8e151dd49a6bd3efcdc042d523dc01df2db8"
+      "sha256": "c3908e2b99edfc8790b0760698233842c6442ede5a06b48aee74056a3ee9fbe1"
     }
   ],
   "repository": "https://github.com/phense/method-core.git",
-  "revision": "fce8cd5b99afd7a65b36053cdb9480fb9554d791",
+  "revision": "307b42788f2596afff2c83a2e700b45638eb830c",
   "schema_version": 1,
-  "version": "0.1.0"
+  "version": "0.2.0"
 }

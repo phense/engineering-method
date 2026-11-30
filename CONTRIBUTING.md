@@ -76,6 +76,9 @@ alone do not prevent sensitive Git history from being published.
 
 ## Release policy
 
+`v0.4.0` adds the single agent loop policy, the `consolidating-agents` skill
+and the agent inventory scanner from Method Core `307b427`, and native Antigravity
+support.
 `v0.3.2` adds the unscripted evaluation runner from Method Core `91e35da`.
 `v0.3.1` adds the skill authoring limits test from Method Core `4300085`.
 `v0.3.0` separates writing into Writing Method and bundles shared support from
